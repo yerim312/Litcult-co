@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-charcoal: #0F172A;
+  --color-navy: #1E3A8A;
+  --color-violet-primary: #7C3AED;
+  --color-warm-ivory: #F8FAFC;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-warm-ivory);
+  color: var(--color-charcoal);
+  margin: 0;
+  padding: 0;
+}
+

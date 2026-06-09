@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>명탐정 코난 x 괴도키드 : 서사 중심의 학과 MT 경험 설계 프로젝트 - Lit-Cult & Co.</title>
+    <!-- Tailwind support & fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              charcoal: '#2C3333',
+              navy: '#1E3A8A',
+              creamIvory: '#FBF9F6',
+              neutralBorder: '#B4A9C3',
+            },
+            fontFamily: {
+              sans: ['"Noto Sans KR"', '"Pretendard"', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        font-family: "Noto Sans KR", "Pretendard", sans-serif;
+        background-color: #F8FAFC;
+        color: #2C3333;
+        margin: 0;
+        padding: 0;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        writing-mode: horizontal-tb !important;
+        -webkit-writing-mode: horizontal-tb !important;
+        text-orientation: mixed !important;
+        display: block !important;
+        width: 100% !important;
+        line-height: 1.4 !important;
+        letter-spacing: normal !important;
+        float: none !important;
+        word-break: keep-all !important;
+        overflow-wrap: break-word !important;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-white text-charcoal flex flex-col justify-between selection:bg-slate-200/30 selection:text-charcoal">
+    
+    <!-- Top Bar Navigation -->
+    <header class="border-b border-slate-200/80 bg-white/95 backdrop-blur-md sticky top-0 z-50 transition-all">
+      <div class="max-w-4xl mx-auto px-6 h-18 flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#1E3A8A] to-[#7C3AED] flex items-center justify-center text-white font-sans font-bold text-base shadow-xs group-hover:scale-105 transition-transform" style="letter-spacing: 1px;">
+            L
+          </span>
+          <div>
+            <span class="font-bold text-charcoal tracking-tight text-sm md:text-base leading-none group-hover:text-[#1E3A8A] transition-colors font-sans" style="letter-spacing: 1px;">
+              Lit-Cult & Co.
+            </span>
+            <span class="font-mono text-[9px] text-[#1E3A8A]/70 uppercase tracking-widest block mt-1">
+              Literature, Culture & Contents
+            </span>
+          </div>
+        </a>
+        <a href="index.html" class="text-xs md:text-sm font-semibold text-charcoal hover:text-navy transition-colors flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-slate-200 px-4 py-2 rounded-xl shadow-2xs">
+          &larr; 메인으로 돌아가기
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Editorial Reading Context -->
+    <main class="max-w-[800px] mx-auto px-6 py-12 md:py-16 flex-1 w-full">
+      <article class="space-y-8">
+        
+        <!-- Category Badge -->
+        <div class="inline-flex items-center gap-2 bg-white border border-neutralBorder text-[#2C3333] font-bold text-2xs tracking-widest uppercase px-3 py-1 rounded-md">
+          PROJECT & PRACTICE
+        </div>
+
+        <!-- Document Header Title -->
+        <h1 class="text-2xl md:text-4xl font-extrabold text-[#0F172A] tracking-tight leading-tight md:leading-snug">
+          명탐정 코난 x 괴도키드 : 서사 중심의 학과 MT 경험 설계 프로젝트
+        </h1>
+
+        <!-- Reading Estimation Meta -->
+        <div class="flex items-center gap-4 text-xs text-slate-400 border-b border-slate-200 pb-6 font-mono font-medium">
+          <span>작성자: 연예림 기획자 (기획운영국장)</span>
+          <span>·</span>
+          <span>리딩타임: 약 5분</span>
+          <span>·</span>
+          <span>발행일: 2026.06.08</span>
+        </div>
+
+        <!-- Section 1: Project Overview Card -->
+        <section class="bg-white border border-slate-250 p-6 rounded-2xl shadow-sm space-y-4">
+          <h2 class="text-xs font-mono font-black uppercase tracking-widest flex items-center gap-2 m-0 bg-gradient-to-r from-[#1E3A8A] to-[#0D1527] border-l-4 border-[#7C3AED] px-5 py-3.5 rounded-xl shadow-md" style="color: #FFFFFF !important; background-color: #1E3A8A;">
+            <span class="w-2 h-2 bg-[#7C3AED] rounded-full animate-pulse" style="background-color: #7C3AED;"></span>
+            PROJECT OVERVIEW
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1.5 text-sm">
+            <div>
+              <span class="block text-2xs text-slate-400 font-mono tracking-wider uppercase font-bold">역할 / Role</span>
+              <span class="block font-bold text-[#0F172A] mt-1">문학문화콘텐츠학과<br class="hidden md:inline"/><span class="text-xs font-medium text-slate-500">(총괄 기획 및 연출)</span></span>
+            </div>
+            <div>
+              <span class="block text-2xs text-slate-400 font-mono tracking-wider uppercase font-bold">일시 / Date</span>
+              <span class="block font-semibold text-[#0F172A] mt-1">2026년 3월</span>
+            </div>
+            <div>
+              <span class="block text-2xs text-slate-400 font-mono tracking-wider uppercase font-bold">핵심 성과 / ACHIEVEMENT</span>
+              <span class="block text-xs text-slate-600 mt-1 leading-relaxed">
+                단순 유흥 위주의 대학교 MT 문화를 탈피, 참여자가 직접 서사의 주인공이 되는 '몰입형 추리 게임 콘텐츠' 도입.
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dynamic key stats card -->
+        <div class="grid grid-cols-2 gap-4 bg-slate-50 border border-slate-200/80 p-5 rounded-2xl">
+          <div class="text-center md:text-left md:pl-4">
+            <span class="block text-2xs text-slate-400 font-mono tracking-wider uppercase">학과생 몰입도 및 전체 참여율</span>
+            <span class="block text-3xl font-black text-charcoal mt-1 font-mono">100%</span>
+          </div>
+          <div class="text-center md:text-left border-l border-slate-200 md:pl-6">
+            <span class="block text-2xs text-slate-400 font-mono tracking-wider uppercase">프로그램 만족도 설문</span>
+            <span class="block text-3xl font-black text-navy mt-1 font-mono">98.7%</span>
+          </div>
+        </div>
+
+        <!-- Section 2: Creative Concept & Storytelling -->
+        <section class="space-y-4">
+          <h2 class="text-base md:text-lg font-bold bg-gradient-to-r from-[#1E3A8A] to-[#0D1527] border-l-4 border-[#7C3AED] px-5 py-4.5 rounded-xl shadow-md flex items-center gap-3" style="color: #FFFFFF !important; background-color: #1E3A8A;">
+            <span class="w-2 h-2 bg-[#7C3AED] rounded-full animate-pulse" style="background-color: #7C3AED;"></span>
+            Creative Concept & Storytelling
+          </h2>
+          <p class="text-slate-700 text-sm md:text-base leading-relaxed text-justify">
+            전 국민에게 친숙한 글로벌 메가 IP인 애니메이션 《명탐정 코난》과 《괴도키드》의 대립 서사를 오프라인 공간에 통째로 이식했습니다. 
+            "3월 29일 밤, 여러분의 다이아몬드를 가지러 가겠다"는 괴도키드의 예고장을 기점으로, 오프라인 참여의 긴장감을 예고하며 기획을 출발했습니다. 
+            특히 참가자 전원에게 사전 조별 드레스코드(조별 지정 색상)를 완벽히 매칭·부여하여, 집단 소속감과 서사적 몰입감을 자연스럽게 장치하였습니다.
+          </p>
+          <blockquote class="border-l-4 border-neutralBorder bg-[#FBF9F6] p-6 rounded-r-2xl shadow-2xs text-[#2C3333] text-sm md:text-base leading-relaxed font-semibold italic">
+            "MT 장소에 발을 들여놓는 순간, 그곳은 더 이상 펜션이 아닌 베이카 타운의 의문의 탐정 사무소가 됩니다."
+          </blockquote>
+        </section>
+
+        <!-- Section 3: Detailed Program Design -->
+        <section class="space-y-6 pt-4">
+          <h2 class="text-base md:text-lg font-bold bg-gradient-to-r from-[#1E3A8A] to-[#0D1527] border-l-4 border-[#7C3AED] px-5 py-4.5 rounded-xl shadow-md flex items-center gap-3" style="color: #FFFFFF !important; background-color: #1E3A8A;">
+            <span class="w-2 h-2 bg-[#7C3AED] rounded-full animate-pulse" style="background-color: #7C3AED;"></span>
+            Detailed Program Design
+          </h2>
+
+          <div class="space-y-6 pl-2">
+            
+            <!-- 1부 -->
+            <div class="space-y-2 bg-white border border-slate-200/60 p-5 rounded-2xl shadow-2xs">
+              <h3 class="text-base font-bold text-[#0F172A] flex items-start gap-2 m-0">
+                <span class="border border-neutralBorder text-[#2C3333] text-xs w-6 h-6 rounded-full flex items-center justify-center font-mono shrink-0 mt-0.5">1</span>
+                <span>1부: 탐정 양성소 (탐정 훈련 미니게임)</span>
+              </h3>
+              <p class="text-sm text-slate-600 pl-8 leading-relaxed text-justify">
+                기획운영팀이 정교하게 배치한 공감각 미니게임을 통해 '진정한 탐정 후보자 자격'을 다집니다. 관찰력(인물 퀴즈), 청력(노래 빈칸 맞추기), 추리력(영어 명대사 스피드 게임), 순발력(도구 활용 탁구공 옮기기) 등 단순한 레크리에이션이 아니라 탐정의 자질을 평가하는 서사적 규칙을 입혔습니다. 아울러 탐정사무소 내부의 '추리 단서 화이트보드 포스터'와 '영롱한 다이아몬드 전시 구역'을 디테일하게 직접 오프라인 연출하여 시각적 완성도와 몰입도를 끌어올렸습니다.
+              </p>
+            </div>
+
+            <!-- 1.5부 -->
+            <div class="space-y-2 bg-white border border-slate-200/60 p-5 rounded-2xl shadow-2xs">
+              <h3 class="text-base font-bold text-[#0F172A] flex items-start gap-2 m-0">
+                <span class="border border-neutralBorder text-[#2C3333] text-xs w-6 h-6 rounded-full flex items-center justify-center font-mono shrink-0 mt-0.5">1.5</span>
+                <span>1.5부: 서사의 반전 (암전 및 사이렌 연출)</span>
+              </h3>
+              <p class="text-sm text-slate-600 pl-8 leading-relaxed text-justify">
+                1부가 성공적으로 마무리되던 찰나, 전체 공간의 메인 전등을 전면 차단(암전)하고 적색 경고 사이렌 사운드와 함께 괴도키드의 시그니처 대사("자, 쇼를 시작해볼까?")를 공간 스피커로 오디오 송출하였습니다. 물리적 감각 전환과 극적 사운드 효과 이후 장내 조명이 켜졌을 때, 전시 구역의 다이아몬드가 유유히 사라지고 새로운 도발 예고장이 놓여있는 연출을 선사하여 참가자들이 전율과 함께 2부 추적 서사로 한순간에 돌입하게 하였습니다.
+              </p>
+            </div>
+
+            <!-- 2부 -->
+            <div class="space-y-2 bg-white border border-slate-200/60 p-5 rounded-2xl shadow-2xs">
+              <h3 class="text-base font-bold text-[#0F172A] flex items-start gap-2 m-0">
+                <span class="border border-neutralBorder text-[#2C3333] text-xs w-6 h-6 rounded-full flex items-center justify-center font-mono shrink-0 mt-0.5">2</span>
+                <span>2부: 괴도키드를 찾아라! (고도화된 심리 수사망)</span>
+              </h3>
+              <p class="text-sm text-slate-600 pl-8 leading-relaxed text-justify">
+                붉은색과 푸른색 조명 대비, 바닥 도처에 흩뿌려진 명함 크기의 고퀄리티 예고장을 통해 '事件 현장'을 완벽하게 입체화하였습니다. 그 속에서 가장 치밀한 추리 작용을 만든 것은 <strong>'조력자(내부 첩자) 시스템'</strong>의 작동이었습니다. 조원들 몰래 괴도키드를 서포트하는 비밀 미션을 모바일/쪽지로 전달받아 행동하는 내부 조력자를 기믹에 삽입함으로써, 서로가 서로를 끊임없이 의심하고 대화 속에 정황을 추리해내는 고도의 사회적 상호작용 심리 게임을 구축했습니다. 시크릿 라이트 펜을 활용한 야간 내·외곽 예고장 조각 숨바꼭질 찾기 퍼즐, 인공지능 변신 포착(틀린 그림 찾기), 수사 단서 노트 릴레이 스케치 등 전 방향 공감각 게임을 긴밀하게 매핑하여 역동성을 높였습니다.
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Section 4: 기획자의 시선 (Retrospective) -->
+        <section class="space-y-4 pt-4">
+          <h2 class="text-base md:text-lg font-bold bg-gradient-to-r from-[#1E3A8A] to-[#0D1527] border-l-4 border-[#7C3AED] px-5 py-4.5 rounded-xl shadow-md flex items-center gap-3" style="color: #FFFFFF !important; background-color: #1E3A8A;">
+            <span class="w-2 h-2 bg-[#7C3AED] rounded-full animate-pulse" style="background-color: #7C3AED;"></span>
+            기획자의 시선 (Retrospective)
+          </h2>
+          <p class="text-slate-700 text-sm md:text-base leading-relaxed text-justify">
+            본 프로젝트는 단순한 일회성 대학교 봄 학과 행사를 완전히 초월하여, <strong>'소비자(참가자)를 어떻게 특정 가상 세계관 속 생생한 아바타이자 주인공으로 둔갑시킬 것인가?'</strong>에 관한 가장 강력한 실전 공간 해답이었습니다. 참가자들은 상품 수준의 물건을 수동적으로 보고 마시는 단계를 뛰어넘어, 타임라인에 맞물린 치밀한 서사적 '추억과 융복합적 경험'을 한순간에 향유하고 공유했습니다.
+          </p>
+          <p class="text-slate-700 text-sm md:text-base leading-relaxed text-justify">
+            원작 지식재산권(IP)이 지닌 서사적 기둥과 대립 구도의 디테일을 현실의 물리적 공간 제어, 청각적 오디오 시퀀스, 그리고 군중 참여 규칙으로 가시화한 혁신적 아카이브입니다.
+          </p>
+        </section>
+
+        <!-- Related tags metric line -->
+        <div class="pt-6 border-t border-slate-200">
+          <span class="text-2xs font-mono text-slate-400 block mb-2 uppercase tracking-widest font-semibold font-bold">Related Taxonomy & Tags</span>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="bg-slate-100 text-[#2C3333] px-3 py-1 rounded-full border border-slate-200 font-medium font-sans">#명탐정코난_공간연출</span>
+            <span class="bg-slate-100 text-[#2C3333] px-3 py-1 rounded-full border border-slate-200 font-medium font-sans">#학과MT_혁신_서사설계</span>
+            <span class="bg-[#FBF9F6] text-[#2C3333] px-3 py-1 rounded-full border border-neutralBorder font-bold font-sans">#내부조력자_심리루프</span>
+            <span class="bg-[#FBF9F6] text-[#2C3333] px-3 py-1 rounded-full border border-neutralBorder font-bold font-sans">#OSMU_실제_공간화</span>
+          </div>
+        </div>
+
+        <!-- Back to portfolio link -->
+        <div class="pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-200/60">
+          <div>
+            <h4 class="text-xs font-bold font-sans text-[#1E3A8A]" style="letter-spacing: 1px;">Lit-Cult & Co. · Project & Practice Notebook</h4>
+            <p class="text-2xs text-slate-400 mt-1">인문학과 미디어 산업 전략을 조망해 온 전문 문화 기획 포트폴리오입니다.</p>
+          </div>
+          <a href="index.html" class="inline-flex items-center gap-1.5 hover:bg-slate-100 px-6 py-3 rounded-xl font-bold text-sm text-[#2C3333] border border-neutralBorder transition-all shadow-2xs shrink-0">
+            &larr; 메인으로 돌아가기
+          </a>
+        </div>
+
+      </article>
+    </main>
+
+    <!-- Footer background Charcoal matching brand layout -->
+    <footer class="border-t border-slate-800 bg-[#0F172A] py-10 px-6 text-white text-center">
+      <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-sans">
+        <div class="flex items-center gap-2 text-left">
+          <span class="font-bold font-sans text-white" style="letter-spacing: 1px;">Lit-Cult & Co.</span>
+          <span>|</span>
+          <span>Designed for Cultural Content Brilliance</span>
+        </div>
+        <div>
+          <span>© 2026 Lit-Cult & Co. All Rights Reserved. Designed for Cultural Content Brilliance.</span>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

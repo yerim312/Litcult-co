@@ -1,0 +1,6 @@
+{
+  "name": "Lit-Cult & Co.",
+  "description": "인문학과 대중문화 트렌드, OSMU 비즈니스 전략을 융합한 전문 문화 기획자 포트폴리오 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
